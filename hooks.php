@@ -5,7 +5,7 @@
  * @author digger <https://github.com/realdigger/SMF-Redirector>
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
- * @version 1.2.8
+ * @version 1.2.9
  *
  * To run this install manually please make sure you place this
  * in the same place and SSI.php and index.php

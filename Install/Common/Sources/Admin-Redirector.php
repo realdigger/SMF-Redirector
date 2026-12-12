@@ -5,7 +5,7 @@
  * @author digger <https://github.com/realdigger/SMF-Redirector>
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
- * @version 1.2.8
+ * @version 1.2.9
  */
 
 if (!defined('SMF')) {

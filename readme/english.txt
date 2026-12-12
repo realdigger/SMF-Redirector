@@ -1,4 +1,4 @@
-[b]Redirector 1.2.8[/b]
+[b]Redirector 1.2.9[/b]
 
 Redirect external HTTP(S) links, hide URL/IURL links and profile websites from guests, or add nofollow. SMF 2.0 (PHP 5.4+) and SMF 2.1 (PHP 7.1+). English, Russian and French. License: [url=https://opensource.org/licenses/MIT]MIT[/url].
 

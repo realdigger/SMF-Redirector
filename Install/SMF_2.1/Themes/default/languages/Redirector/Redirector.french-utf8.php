@@ -6,7 +6,7 @@
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
  * @French transtation, alexetgus, http://chez-oim.org
- * @version 1.2.8
+ * @version 1.2.9
  */
 
 $txt['redirector_description']               = 'Rediriger et cacher les liens externes. Vous devez ajouter à votre fichier robots.txt<br> 

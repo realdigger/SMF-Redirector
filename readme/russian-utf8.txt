@@ -1,4 +1,4 @@
-[b]Redirector 1.2.8[/b]
+[b]Redirector 1.2.9[/b]
 
 Перенаправление внешних HTTP(S)-ссылок, скрытие URL/IURL-ссылок и сайтов профилей от гостей, nofollow. SMF 2.0 (PHP 5.4+) и SMF 2.1 (PHP 7.1+). Английский, русский и французский языки. Лицензия: [url=https://opensource.org/licenses/MIT]MIT[/url].
 

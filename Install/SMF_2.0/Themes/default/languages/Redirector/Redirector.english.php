@@ -1,11 +1,11 @@
 <?php
 /**
  * @package SMF Redirector
- * @file Redirector.english-utf8.php
+ * @file Redirector.english.php
  * @author digger <https://github.com/realdigger/SMF-Redirector>
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
- * @version 1.2.8
+ * @version 1.2.9
  */
 
 $txt['redirector_description']               = 'Redirect and hiding for external links. You should add to your robots.txt file<br> 
