@@ -2,3 +2,10 @@
 misc/
 *.iml
 todo.txt
+/tests/
+/docs/
+/.agents/
+/.codex/
+/AGENTS.md
+/inbox/
+/release/

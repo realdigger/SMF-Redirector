@@ -1,0 +1,13 @@
+[b]Redirector 1.2.8[/b]
+
+Redirect external HTTP(S) links, hide URL/IURL links and profile websites from guests, or add nofollow. SMF 2.0 (PHP 5.4+) and SMF 2.1 (PHP 7.1+). English, Russian and French. License: [url=https://opensource.org/licenses/MIT]MIT[/url].
+
+Install this package with Package Manager. Configure it in Admin > Configuration > Modification Settings > Links Redirector. Exact whitelist domains: one per line. Delay: 0-3600 seconds. Custom page HTML accepts {LINK} and {TIME}; hidden-link messages are plain text.
+
+Base64 is not encryption. Only HTTP(S) destinations without credentials/control characters are accepted. Session and referrer checks may restrict copied links, Tapatalk or SSI. A missing referrer requires a valid forum-generated session signature. Guest hiding does not cover arbitrary plain-text URLs or raw post exports.
+
+Reinstallation preserves settings. Uninstallation removes hooks and files, retaining settings and posts.
+
+Optional server signature protection allows links to be copied between sessions when session and referrer checks are disabled. Existing unsigned links stop working when enabled. A signature does not establish that a destination is safe.
+
+[url=https://github.com/realdigger/SMF-Redirector]GitHub and documentation[/url]

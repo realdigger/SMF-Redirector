@@ -2,10 +2,10 @@
 /**
  * @package SMF Redirector
  * @file hooks.php
- * @author digger <digger@mysmf.ru> <http://mysmf.ru>
+ * @author digger <https://github.com/realdigger/SMF-Redirector>
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
- * @version 1.2
+ * @version 1.2.8
  *
  * To run this install manually please make sure you place this
  * in the same place and SSI.php and index.php

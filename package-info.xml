@@ -5,23 +5,28 @@
     <id>digger:redirector</id>
     <name>Redirector</name>
     <type>modification</type>
-    <version>1.2.7</version>
+    <version>1.2.8</version>
 
     <install for="2.0 - 2.0.99">
-        <readme parsebbc="true">README.bbc</readme>
-        <require-dir name="Sources" destination="$boarddir"/>
-        <require-dir name="Themes" destination="$boarddir"/>
+        <readme parsebbc="true">readme/english.txt</readme>
+        <readme lang="russian" parsebbc="true">readme/russian.txt</readme>
+        <readme lang="russian-utf8" parsebbc="true">readme/russian-utf8.txt</readme>
+        <require-file name="Sources/Mod-Redirector.php" destination="$sourcedir"/>
+        <require-file name="Sources/Admin-Redirector.php" destination="$sourcedir"/>
+        <require-dir name="Themes/default/languages/Redirector" destination="$languagedir"/>
         <database>settings.php</database>
-        <database>hooks.php</database>
+        <code>hooks.php</code>
         <redirect url="?action=admin;area=modsettings;sa=redirector"/>
     </install>
 
     <install for="2.1 - 2.1.99">
-        <readme parsebbc="true">README.bbc</readme>
-        <require-dir name="Sources" destination="$boarddir"/>
+        <readme parsebbc="true">readme/english.txt</readme>
+        <readme lang="russian" parsebbc="true">readme/russian-utf8.txt</readme>
+        <require-file name="Sources/Mod-Redirector.php" destination="$sourcedir"/>
+        <require-file name="Sources/Admin-Redirector.php" destination="$sourcedir"/>
         <require-dir name="Themes_2.1/Redirector" destination="$languagedir"/>
         <database>settings.php</database>
-        <database>hooks.php</database>
+        <code>hooks.php</code>
         <redirect url="?action=admin;area=modsettings;sa=redirector"/>
     </install>
 
@@ -29,7 +34,7 @@
         <remove-dir name="$languagedir/Redirector"/>
         <remove-file name="$sourcedir/Mod-Redirector.php"/>
         <remove-file name="$sourcedir/Admin-Redirector.php"/>
-        <database>hooks.php</database>
+        <code>hooks.php</code>
     </uninstall>
 
 </package-info>

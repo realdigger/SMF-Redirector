@@ -1,10 +1,10 @@
-[b]SMF Redirector mod[/b]
+[b]SMF Redirector mod 1.2.8[/b]
 
-Author: digger [url]http://mysmf.ru[/url]
+Author: digger [url]https://github.com/realdigger/SMF-Redirector[/url]
 License: The MIT License (MIT)
 Hooks only: Yes
 Compatible with: SMF 2.0, SMF 2.1
-Languages: English, Russian
+Languages: English, Russian, French
 GitHub: [url]https://github.com/realdigger/SMF-Redirector[/url]
 
 Redirect for external links. Hide links from guests.
@@ -17,3 +17,9 @@ Features:
 * Hide links for guests
 * Delayed or instantly redirection
 * Domains white list
+* Optional server-signed redirect destinations
+
+Settings: Admin > Configuration > Modification Settings > Links Redirector.
+Delay: 0-3600 seconds. Exact whitelist domains, one per line. Only HTTP(S) redirect destinations are accepted. Base64 is not encryption. Session/referrer protection can restrict copied links, Tapatalk and SSI. Reinstallation preserves settings; uninstallation removes hooks/files and retains settings.
+
+Server signature protection is optional. Signed links work across sessions when session and referrer checks are disabled. Enabling it invalidates old unsigned links. A signature does not establish that the destination is safe.

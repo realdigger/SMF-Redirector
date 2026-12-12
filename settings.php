@@ -2,16 +2,16 @@
 /**
  * @package SMF Redirector
  * @file add_settings.php
- * @author digger <digger@mysmf.ru> <http://mysmf.ru>
+ * @author digger <https://github.com/realdigger/SMF-Redirector>
  * @copyright Copyright (c) 2015-2017, digger
  * @license The MIT License (MIT) https://opensource.org/licenses/MIT
- * @version 1.2
+ * @version 1.2.8
  *
  * To run this install manually please make sure you place this
  * in the same place and SSI.php and index.php
  */
 
-global $context, $user_info, $boardurl;
+global $context, $user_info, $boardurl, $modSettings;
 
 if (file_exists(dirname(__FILE__) . '/SSI.php') && !defined('SMF')) {
     require_once(dirname(__FILE__) . '/SSI.php');
@@ -34,11 +34,13 @@ $mod_settings = [
             PHP_URL_HOST
         ) . "\nlink.tapatalk.com\nyoutu.be\nyoutube.com\nwww.youtube.com",
     'redirector_hide_guest_links'          => 0,
+    'redirector_nofollow_links'            => 0,
     'redirector_hide_guest_custom_message' => '',
     'redirector_page_guests_text'          => '',
     'redirector_page_members_text'         => '',
     'redirector_check_referrer'            => 0,
     'redirector_check_session'             => 0,
+    'redirector_check_signature'           => 0,
     'redirector_action_name'               => '',
 ];
 
